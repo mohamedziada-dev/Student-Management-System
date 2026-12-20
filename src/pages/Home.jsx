@@ -10,7 +10,6 @@ const stats = [
 export default function Home() {
   return (
     <div className="min-h-screen transition-colors duration-300 bg-app-bg text-app-text">
-      
       {/* Hero Section */}
       <section
         className="relative h-150 bg-cover bg-center text-white py-24 px-4 shadow-md"
@@ -20,10 +19,11 @@ export default function Home() {
       >
         <div className="mx-auto max-w-5xl text-center relative z-10">
           <h1 className="text-4xl font-extrabold md:text-6xl tracking-tight text-white">
-            Students Management System 
+            Students Management System
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-200">
-            تعرّف على الطلاب، واستكشف الكورسات المتاحة، وابدأ رحلة التعلم الآن.
+            Meet the students, explore available courses, and start your
+            learning journey today.
           </p>
 
           <div className="mt-28 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -48,9 +48,7 @@ export default function Home() {
         <div className="grid grid-cols-3 divide-x divide-app-border rounded-2xl bg-card-bg p-6 text-center shadow-xl border border-app-border transition-colors duration-300">
           {stats.map((s) => (
             <div key={s.label} className="px-2">
-              <p className="text-3xl font-bold text-brand">
-                {s.value}
-              </p>
+              <p className="text-3xl font-bold text-brand">{s.value}</p>
               <p className="text-sm font-medium text-muted-text mt-1">
                 {s.label}
               </p>
@@ -81,9 +79,7 @@ export default function Home() {
             >
               <div>
                 <div className="mb-4 text-4xl">{c.icon}</div>
-                <h3 className="text-xl font-bold text-app-text">
-                  {c.title}
-                </h3>
+                <h3 className="text-xl font-bold text-app-text">{c.title}</h3>
                 <p className="mt-2 text-sm text-muted-text leading-relaxed">
                   {c.desc}
                 </p>
@@ -101,7 +97,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
     </div>
   );
 }
