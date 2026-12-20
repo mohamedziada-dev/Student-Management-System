@@ -1,0 +1,80 @@
+
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* إخفاء أيقونة إظهار كلمة السر الافتراضية في Edge و IE */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
+/* إخفاء أيقونة العين الافتراضية في متصفحات Webkit */
+input::-webkit-contacts-auto-fill-button,
+input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+}
+
+/* Light Mode */
+:root {
+  --bg-main: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-nav: #f1f5f9;
+
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+
+  --border-color: #e2e8f0;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  --accent-success: #076a4b;
+
+  /* Red */
+  --accent-danger: #dc2626;
+  --accent-danger-hover: #b91c1c;
+}
+
+/* Dark Mode */
+.dark {
+  --bg-main: #020617;
+  --bg-card: #0e0923;
+  --bg-nav: #0f172a;
+
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --border-color: #1e293b;
+
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+
+  --accent-success: #088e61;
+
+  /* Red */
+  --accent-danger: #fe0202;
+  --accent-danger-hover: #af0000;
+}
+
+/* Tailwind CSS v4 Theme */
+@theme {
+  --color-app-bg: var(--bg-main);
+  --color-card-bg: var(--bg-card);
+  --color-nav-bg: var(--bg-nav);
+
+  --color-app-text: var(--text-main);
+  --color-muted-text: var(--text-muted);
+
+  --color-app-border: var(--border-color);
+
+  --color-brand: var(--primary);
+  --color-brand-hover: var(--primary-hover);
+
+  --color-success: var(--accent-success);
+
+  --color-danger: var(--accent-danger);
+  --color-danger-hover: var(--accent-danger-hover);
+}
