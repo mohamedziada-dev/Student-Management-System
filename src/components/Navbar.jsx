@@ -23,7 +23,7 @@ export default function Navbar() {
 
   return (
     <nav className="bg-nav-bg text-app-text border-b border-app-border transition-colors duration-300">
-      <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-6 py-4">
+      <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between px-6 py-4">
         {/* Brand */}
         <Link to="/" className="text-2xl font-bold tracking-tight text-brand">
           SmS
