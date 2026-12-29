@@ -31,7 +31,7 @@ export default function Footer() {
         </Link>
         
         <p className="text-xs sm:text-sm text-muted-text">
-          Student Management & Commerce Platform
+          Student Management Platform
         </p>
       </div>
 
