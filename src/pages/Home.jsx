@@ -7,6 +7,7 @@ const stats = [
   { value: "100%", label: "Fun" },
 ];
 
+// HTML 
 export default function Home() {
   return (
     <div className="min-h-screen transition-colors duration-300 bg-app-bg text-app-text">
@@ -70,12 +71,12 @@ export default function Home() {
             View all →
           </Link>
         </div>
-
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Sub courses card */}
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 ">
           {courses.slice(0, 3).map((c) => (
             <div
               key={c.id}
-              className="flex flex-col justify-between rounded-2xl border transition-all duration-300 bg-card-bg border-app-border text-app-text shadow-sm hover:-translate-y-1.5 hover:shadow-xl p-6"
+              className="flex flex-col justify-between rounded-2xl border transition-all duration-300 bg-card-bg border-app-border text-app-text shadow-sm  hover:-translate-y-1.5 hover:shadow-xl p-6"
             >
               <div>
                 <div className="mb-4 text-4xl">{c.icon}</div>
